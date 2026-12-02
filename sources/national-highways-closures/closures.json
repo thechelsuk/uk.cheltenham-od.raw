@@ -371,8 +371,8 @@
            },
            "carriagewayExtensionG": {
             "impactOnCarriageway": {
-             "numberOfLanesRestricted": 0,
-             "numberOfOperationalLanes": 2
+             "numberOfLanesRestricted": 1,
+             "numberOfOperationalLanes": 1
             }
            },
            "lane": [
@@ -381,7 +381,7 @@
               "impactOnLanes": {
                "impactExtensionG": {
                 "laneImpactDirection": "aligned",
-                "lanesStatus": "Open"
+                "lanesStatus": "Closed"
                }
               }
              },
@@ -396,13 +396,43 @@
               "impactOnLanes": {
                "impactExtensionG": {
                 "laneImpactDirection": "aligned",
-                "lanesStatus": "Open"
+                "lanesStatus": "Divert"
                }
               }
              },
              "laneNumber": 2,
              "laneUsage": {
               "extendedValueG": "cl2",
+              "value": "extendedG"
+             }
+            },
+            {
+             "laneExtensionG": {
+              "impactOnLanes": {
+               "impactExtensionG": {
+                "laneImpactDirection": "aligned",
+                "lanesStatus": "Open"
+               }
+              }
+             },
+             "laneNumber": 3,
+             "laneUsage": {
+              "extendedValueG": "cl3",
+              "value": "extendedG"
+             }
+            },
+            {
+             "laneExtensionG": {
+              "impactOnLanes": {
+               "impactExtensionG": {
+                "laneImpactDirection": "aligned",
+                "lanesStatus": "Open"
+               }
+              }
+             },
+             "laneNumber": 4,
+             "laneUsage": {
+              "extendedValueG": "cl4",
               "value": "extendedG"
              }
             }
