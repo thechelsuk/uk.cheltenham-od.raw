@@ -14,156 +14,6 @@
  "platformAvailable": true,
  "trainServices": [
   {
-   "destination": [
-    {
-     "assocIsCancelled": false,
-     "crs": "WOF",
-     "locationName": "Worcester Foregate Street"
-    }
-   ],
-   "detachFront": false,
-   "eta": "09:48",
-   "etd": "09:49",
-   "filterLocationCancelled": false,
-   "futureCancellation": false,
-   "futureDelay": false,
-   "isCancelled": false,
-   "isCircularRoute": false,
-   "isReverseFormation": false,
-   "length": 5,
-   "operator": "Great Western Railway",
-   "operatorCode": "GW",
-   "origin": [
-    {
-     "assocIsCancelled": false,
-     "crs": "BRI",
-     "locationName": "Bristol Temple Meads"
-    }
-   ],
-   "platform": "2",
-   "previousCallingPoints": [
-    {
-     "assocIsCancelled": false,
-     "callingPoint": [
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "BRI",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Bristol Temple Meads",
-       "rerouteDelay": 0,
-       "st": "08:38"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "FIT",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Filton Abbey Wood",
-       "rerouteDelay": 0,
-       "st": "08:47"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "BPW",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Bristol Parkway",
-       "rerouteDelay": 0,
-       "st": "08:51"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "YAE",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Yate",
-       "rerouteDelay": 0,
-       "st": "09:00"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "CDU",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Cam & Dursley",
-       "rerouteDelay": 0,
-       "st": "09:12"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "GCR",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Gloucester",
-       "rerouteDelay": 0,
-       "st": "09:35"
-      }
-     ],
-     "serviceChangeRequired": false,
-     "serviceType": "train"
-    }
-   ],
-   "serviceID": "11268824CHLTNHM_",
-   "serviceType": "train",
-   "sta": "09:45",
-   "std": "09:47",
-   "subsequentCallingPoints": [
-    {
-     "assocIsCancelled": false,
-     "callingPoint": [
-      {
-       "affectedByDiversion": false,
-       "crs": "ASC",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Ashchurch for Tewkesbury",
-       "rerouteDelay": 0,
-       "st": "09:54"
-      },
-      {
-       "affectedByDiversion": false,
-       "crs": "WOS",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Worcester Shrub Hill",
-       "rerouteDelay": 0,
-       "st": "10:16"
-      },
-      {
-       "affectedByDiversion": false,
-       "crs": "WOF",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Worcester Foregate Street",
-       "rerouteDelay": 0,
-       "st": "10:19"
-      }
-     ],
-     "serviceChangeRequired": false,
-     "serviceType": "train"
-    }
-   ]
-  },
-  {
    "delayReason": "This service has been delayed by a late running train being in front of this one",
    "destination": [
     {
@@ -1300,9 +1150,9 @@
      "callingPoint": [
       {
        "affectedByDiversion": false,
+       "at": "On time",
        "crs": "WOF",
        "detachFront": false,
-       "et": "On time",
        "isCancelled": false,
        "length": 2,
        "locationName": "Worcester Foregate Street",
@@ -1311,9 +1161,9 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "On time",
        "crs": "WOS",
        "detachFront": false,
-       "et": "On time",
        "isCancelled": false,
        "length": 2,
        "locationName": "Worcester Shrub Hill",
@@ -1417,7 +1267,14 @@
    ]
   },
   {
-   "delayReason": "This service has been delayed by a member of train crew being unavailable earlier",
+   "cancelReason": "This service has been cancelled because of train crew being delayed by service disruption",
+   "currentDestinations": [
+    {
+     "assocIsCancelled": false,
+     "crs": "GCR",
+     "locationName": "Gloucester"
+    }
+   ],
    "destination": [
     {
      "assocIsCancelled": false,
@@ -1426,11 +1283,11 @@
     }
    ],
    "detachFront": false,
-   "eta": "10:44",
+   "eta": "Cancelled",
    "filterLocationCancelled": false,
    "futureCancellation": false,
    "futureDelay": false,
-   "isCancelled": false,
+   "isCancelled": true,
    "isCircularRoute": false,
    "isReverseFormation": false,
    "length": 2,
@@ -1462,10 +1319,10 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "09:48",
        "crs": "NWP",
        "delayReason": "This service has been delayed by a member of train crew being unavailable earlier",
        "detachFront": false,
-       "et": "09:48",
        "isCancelled": false,
        "length": 2,
        "locationName": "Newport (South Wales)",
@@ -1474,10 +1331,10 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "09:58",
        "crs": "STJ",
        "delayReason": "This service has been delayed by a member of train crew being unavailable earlier",
        "detachFront": false,
-       "et": "09:58",
        "isCancelled": false,
        "length": 2,
        "locationName": "Severn Tunnel Junction",
@@ -1486,10 +1343,10 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "10:01",
        "crs": "CDT",
        "delayReason": "This service has been delayed by a member of train crew being unavailable earlier",
        "detachFront": false,
-       "et": "10:00",
        "isCancelled": false,
        "length": 2,
        "locationName": "Caldicot",
@@ -1501,7 +1358,7 @@
        "crs": "CPW",
        "delayReason": "This service has been delayed by a member of train crew being unavailable earlier",
        "detachFront": false,
-       "et": "10:08",
+       "et": "10:09",
        "isCancelled": false,
        "length": 2,
        "locationName": "Chepstow",
@@ -1525,12 +1382,12 @@
        "crs": "GCR",
        "delayReason": "This service has been delayed by a member of train crew being unavailable earlier",
        "detachFront": false,
-       "et": "10:36",
+       "et": "10:35",
        "isCancelled": false,
        "length": 2,
        "locationName": "Gloucester",
        "rerouteDelay": 0,
-       "st": "10:17"
+       "st": "10:16"
       }
      ],
      "serviceChangeRequired": false,
@@ -1821,7 +1678,7 @@
     }
    ],
    "detachFront": false,
-   "eta": "Delayed",
+   "eta": "10:48",
    "filterLocationCancelled": false,
    "futureCancellation": false,
    "futureDelay": false,
@@ -1880,10 +1737,10 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "09:58",
        "crs": "SWI",
        "delayReason": "This service has been delayed by a shortage of train crew",
        "detachFront": false,
-       "et": "Delayed",
        "isCancelled": false,
        "length": 5,
        "locationName": "Swindon",
@@ -1895,7 +1752,7 @@
        "crs": "KEM",
        "delayReason": "This service has been delayed by a shortage of train crew",
        "detachFront": false,
-       "et": "Delayed",
+       "et": "10:10",
        "isCancelled": false,
        "length": 5,
        "locationName": "Kemble",
@@ -1907,7 +1764,7 @@
        "crs": "STD",
        "delayReason": "This service has been delayed by a shortage of train crew",
        "detachFront": false,
-       "et": "Delayed",
+       "et": "10:25",
        "isCancelled": false,
        "length": 5,
        "locationName": "Stroud",
@@ -1919,7 +1776,7 @@
        "crs": "SHU",
        "delayReason": "This service has been delayed by a shortage of train crew",
        "detachFront": false,
-       "et": "Delayed",
+       "et": "10:29",
        "isCancelled": false,
        "length": 5,
        "locationName": "Stonehouse",
@@ -1931,7 +1788,7 @@
        "crs": "GCR",
        "delayReason": "This service has been delayed by a shortage of train crew",
        "detachFront": false,
-       "et": "Delayed",
+       "et": "10:40",
        "isCancelled": false,
        "length": 5,
        "locationName": "Gloucester",
@@ -1946,6 +1803,131 @@
    "serviceID": "11268664CHLTNHM_",
    "serviceType": "train",
    "sta": "10:31"
+  },
+  {
+   "cancelReason": "This service has been cancelled because of train crew being delayed by service disruption",
+   "currentOrigins": [
+    {
+     "assocIsCancelled": false,
+     "crs": "GCR",
+     "locationName": "Gloucester"
+    }
+   ],
+   "destination": [
+    {
+     "assocIsCancelled": false,
+     "crs": "CDF",
+     "locationName": "Cardiff Central"
+    }
+   ],
+   "detachFront": false,
+   "etd": "Cancelled",
+   "filterLocationCancelled": false,
+   "futureCancellation": false,
+   "futureDelay": false,
+   "isCancelled": true,
+   "isCircularRoute": false,
+   "isReverseFormation": false,
+   "length": 2,
+   "operator": "Transport for Wales",
+   "operatorCode": "AW",
+   "origin": [
+    {
+     "assocIsCancelled": false,
+     "crs": "CNM",
+     "locationName": "Cheltenham Spa"
+    }
+   ],
+   "platform": "1",
+   "serviceID": "11271747CHLTNHM_",
+   "serviceType": "train",
+   "std": "10:40",
+   "subsequentCallingPoints": [
+    {
+     "assocIsCancelled": false,
+     "callingPoint": [
+      {
+       "affectedByDiversion": false,
+       "crs": "GCR",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 2,
+       "locationName": "Gloucester",
+       "rerouteDelay": 0,
+       "st": "10:50"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "LYD",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 2,
+       "locationName": "Lydney",
+       "rerouteDelay": 0,
+       "st": "11:09"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "CPW",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 2,
+       "locationName": "Chepstow",
+       "rerouteDelay": 0,
+       "st": "11:18"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "CDT",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 2,
+       "locationName": "Caldicot",
+       "rerouteDelay": 0,
+       "st": "11:27"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "STJ",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 2,
+       "locationName": "Severn Tunnel Junction",
+       "rerouteDelay": 0,
+       "st": "11:30"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "NWP",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 2,
+       "locationName": "Newport (South Wales)",
+       "rerouteDelay": 0,
+       "st": "11:43"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "CDF",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 2,
+       "locationName": "Cardiff Central",
+       "rerouteDelay": 0,
+       "st": "11:59"
+      }
+     ],
+     "serviceChangeRequired": false,
+     "serviceType": "train"
+    }
+   ]
   }
  ]
 }
