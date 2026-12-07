@@ -3,139 +3,128 @@
   "Count": 8
  },
  "areServicesAvailable": true,
- "crs": "CNM",
- "filterType": "to",
- "locationName": "Cheltenham Spa",
- "platformAvailable": true,
- "trainServices": [
+ "busServices": [
   {
    "destination": [
     {
      "assocIsCancelled": false,
-     "crs": "CNM",
-     "locationName": "Cheltenham Spa"
+     "crs": "BHM",
+     "locationName": "Birmingham New Street"
     }
    ],
    "detachFront": false,
-   "eta": "22:37",
+   "eta": "On time",
    "filterLocationCancelled": false,
    "futureCancellation": false,
    "futureDelay": false,
    "isCancelled": false,
    "isCircularRoute": false,
    "isReverseFormation": false,
-   "length": 5,
-   "operator": "Great Western Railway",
-   "operatorCode": "GW",
+   "length": 0,
+   "operator": "CrossCountry",
+   "operatorCode": "XC",
    "origin": [
     {
      "assocIsCancelled": false,
-     "crs": "PAD",
-     "locationName": "London Paddington"
+     "crs": "NWP",
+     "locationName": "Newport (South Wales)"
     }
    ],
-   "platform": "2",
+   "platform": "BUS",
    "previousCallingPoints": [
     {
      "assocIsCancelled": false,
      "callingPoint": [
       {
        "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "PAD",
+       "crs": "NWP",
        "detachFront": false,
+       "et": "On time",
        "isCancelled": false,
-       "length": 5,
-       "locationName": "London Paddington",
+       "length": 0,
+       "locationName": "Newport (South Wales)",
        "rerouteDelay": 0,
-       "st": "20:34"
+       "st": "22:20"
       },
       {
        "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "RDG",
+       "crs": "STJ",
        "detachFront": false,
+       "et": "On time",
        "isCancelled": false,
-       "length": 5,
-       "locationName": "Reading",
+       "length": 0,
+       "locationName": "Severn Tunnel Junction",
        "rerouteDelay": 0,
-       "st": "21:00"
+       "st": "22:50"
       },
       {
        "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "DID",
+       "crs": "CDT",
        "detachFront": false,
+       "et": "On time",
        "isCancelled": false,
-       "length": 5,
-       "locationName": "Didcot Parkway",
+       "length": 0,
+       "locationName": "Caldicot",
        "rerouteDelay": 0,
-       "st": "21:14"
+       "st": "23:00"
       },
       {
        "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "SWI",
+       "crs": "CPW",
        "detachFront": false,
+       "et": "On time",
        "isCancelled": false,
-       "length": 5,
-       "locationName": "Swindon",
+       "length": 0,
+       "locationName": "Chepstow",
        "rerouteDelay": 0,
-       "st": "21:32"
+       "st": "23:20"
       },
       {
        "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "KEM",
+       "crs": "LYD",
        "detachFront": false,
+       "et": "On time",
        "isCancelled": false,
-       "length": 5,
-       "locationName": "Kemble",
+       "length": 0,
+       "locationName": "Lydney",
        "rerouteDelay": 0,
-       "st": "21:44"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "STD",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Stroud",
-       "rerouteDelay": 0,
-       "st": "22:00"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "SHU",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Stonehouse",
-       "rerouteDelay": 0,
-       "st": "22:05"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "22:30",
-       "crs": "GCR",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Gloucester",
-       "rerouteDelay": 0,
-       "st": "22:26"
+       "st": "23:35"
       }
      ],
      "serviceChangeRequired": false,
      "serviceType": "train"
     }
    ],
-   "serviceID": "11443063CHLTNHM_",
-   "serviceType": "train",
-   "sta": "22:34"
-  },
+   "serviceID": "11483906CHLTNHM_",
+   "serviceType": "bus",
+   "sta": "00:35",
+   "subsequentCallingPoints": [
+    {
+     "assocIsCancelled": false,
+     "callingPoint": [
+      {
+       "affectedByDiversion": false,
+       "crs": "BHM",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Birmingham New Street",
+       "rerouteDelay": 0,
+       "st": "01:55"
+      }
+     ],
+     "serviceChangeRequired": false,
+     "serviceType": "train"
+    }
+   ]
+  }
+ ],
+ "crs": "CNM",
+ "filterType": "to",
+ "locationName": "Cheltenham Spa",
+ "platformAvailable": true,
+ "trainServices": [
   {
    "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
    "destination": [
@@ -146,15 +135,15 @@
     }
    ],
    "detachFront": false,
-   "eta": "23:05",
-   "etd": "23:06",
+   "eta": "23:11",
+   "etd": "23:12",
    "filterLocationCancelled": false,
    "futureCancellation": false,
    "futureDelay": false,
    "isCancelled": false,
    "isCircularRoute": false,
    "isReverseFormation": false,
-   "length": 0,
+   "length": 10,
    "operator": "CrossCountry",
    "operatorCode": "XC",
    "origin": [
@@ -175,7 +164,7 @@
        "crs": "EDB",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Edinburgh",
        "rerouteDelay": 0,
        "st": "17:04"
@@ -186,7 +175,7 @@
        "crs": "DUN",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Dunbar",
        "rerouteDelay": 0,
        "st": "17:26"
@@ -197,7 +186,7 @@
        "crs": "BWK",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Berwick-upon-Tweed",
        "rerouteDelay": 0,
        "st": "17:50"
@@ -208,7 +197,7 @@
        "crs": "ALM",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Alnmouth",
        "rerouteDelay": 0,
        "st": "18:10"
@@ -219,7 +208,7 @@
        "crs": "NCL",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Newcastle",
        "rerouteDelay": 0,
        "st": "18:40"
@@ -230,7 +219,7 @@
        "crs": "DHM",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Durham",
        "rerouteDelay": 0,
        "st": "18:53"
@@ -241,7 +230,7 @@
        "crs": "DAR",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Darlington",
        "rerouteDelay": 0,
        "st": "19:11"
@@ -252,7 +241,7 @@
        "crs": "YRK",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "York",
        "rerouteDelay": 0,
        "st": "19:42"
@@ -264,7 +253,7 @@
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Leeds",
        "rerouteDelay": 0,
        "st": "20:15"
@@ -276,7 +265,7 @@
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Wakefield Westgate",
        "rerouteDelay": 0,
        "st": "20:27"
@@ -288,7 +277,7 @@
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Sheffield",
        "rerouteDelay": 0,
        "st": "20:55"
@@ -300,7 +289,7 @@
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Chesterfield",
        "rerouteDelay": 0,
        "st": "21:07"
@@ -312,7 +301,7 @@
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Derby",
        "rerouteDelay": 0,
        "st": "21:31"
@@ -324,7 +313,7 @@
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Burton-on-Trent",
        "rerouteDelay": 0,
        "st": "21:41"
@@ -336,7 +325,7 @@
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Tamworth",
        "rerouteDelay": 0,
        "st": "21:52"
@@ -348,7 +337,7 @@
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Birmingham New Street",
        "rerouteDelay": 0,
        "st": "22:12"
@@ -358,9 +347,9 @@
        "crs": "WOP",
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
-       "et": "22:51",
+       "et": "22:57",
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Worcestershire Parkway",
        "rerouteDelay": 0,
        "st": "22:35"
@@ -383,9 +372,9 @@
        "crs": "BPW",
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
-       "et": "23:34",
+       "et": "23:39",
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Bristol Parkway",
        "rerouteDelay": 0,
        "st": "23:20"
@@ -395,9 +384,9 @@
        "crs": "BRI",
        "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
        "detachFront": false,
-       "et": "23:42",
+       "et": "23:48",
        "isCancelled": false,
-       "length": 0,
+       "length": 10,
        "locationName": "Bristol Temple Meads",
        "rerouteDelay": 0,
        "st": "23:34"
@@ -977,9 +966,9 @@
      "callingPoint": [
       {
        "affectedByDiversion": false,
+       "at": "On time",
        "crs": "WOS",
        "detachFront": false,
-       "et": "On time",
        "isCancelled": false,
        "length": 5,
        "locationName": "Worcester Shrub Hill",
@@ -1137,9 +1126,9 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "On time",
        "crs": "KEM",
        "detachFront": false,
-       "et": "On time",
        "isCancelled": false,
        "length": 5,
        "locationName": "Kemble",
@@ -1187,6 +1176,109 @@
    "serviceID": "11443064CHLTNHM_",
    "serviceType": "train",
    "sta": "23:31"
+  },
+  {
+   "cancelReason": "This service has been cancelled because of a shortage of train crew",
+   "currentDestinations": [
+    {
+     "assocIsCancelled": false,
+     "crs": "GCR",
+     "locationName": "Gloucester"
+    }
+   ],
+   "destination": [
+    {
+     "assocIsCancelled": false,
+     "crs": "CNM",
+     "locationName": "Cheltenham Spa"
+    }
+   ],
+   "detachFront": false,
+   "eta": "Cancelled",
+   "filterLocationCancelled": false,
+   "futureCancellation": false,
+   "futureDelay": false,
+   "isCancelled": true,
+   "isCircularRoute": false,
+   "isReverseFormation": false,
+   "length": 3,
+   "operator": "Great Western Railway",
+   "operatorCode": "GW",
+   "origin": [
+    {
+     "assocIsCancelled": false,
+     "crs": "SWI",
+     "locationName": "Swindon"
+    }
+   ],
+   "platform": "2",
+   "previousCallingPoints": [
+    {
+     "assocIsCancelled": false,
+     "callingPoint": [
+      {
+       "affectedByDiversion": false,
+       "crs": "SWI",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 3,
+       "locationName": "Swindon",
+       "rerouteDelay": 0,
+       "st": "23:42"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "KEM",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 3,
+       "locationName": "Kemble",
+       "rerouteDelay": 0,
+       "st": "23:55"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "STD",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 3,
+       "locationName": "Stroud",
+       "rerouteDelay": 0,
+       "st": "00:10"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "SHU",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 3,
+       "locationName": "Stonehouse",
+       "rerouteDelay": 0,
+       "st": "00:15"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "GCR",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 3,
+       "locationName": "Gloucester",
+       "rerouteDelay": 0,
+       "st": "00:29"
+      }
+     ],
+     "serviceChangeRequired": false,
+     "serviceType": "train"
+    }
+   ],
+   "serviceID": "11448149CHLTNHM_",
+   "serviceType": "train",
+   "sta": "00:43"
   }
  ]
 }
