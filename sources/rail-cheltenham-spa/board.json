@@ -255,6 +255,7 @@
    ]
   },
   {
+   "delayReason": "This service has been delayed by this train being late from the depot",
    "destination": [
     {
      "assocIsCancelled": false,
@@ -264,8 +265,8 @@
     }
    ],
    "detachFront": false,
-   "eta": "On time",
-   "etd": "On time",
+   "eta": "Delayed",
+   "etd": "Delayed",
    "filterLocationCancelled": false,
    "futureCancellation": false,
    "futureDelay": false,
@@ -290,8 +291,9 @@
       {
        "affectedByDiversion": false,
        "crs": "BHM",
+       "delayReason": "This service has been delayed by this train being late from the depot",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Birmingham New Street",
@@ -313,10 +315,11 @@
      "assocIsCancelled": false,
      "callingPoint": [
       {
-       "affectedByDiversion": false,
+       "affectedByDiversion": true,
        "crs": "GCR",
+       "delayReason": "This service has been delayed by this train being late from the depot",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Gloucester",
@@ -324,10 +327,11 @@
        "st": "06:16"
       },
       {
-       "affectedByDiversion": false,
+       "affectedByDiversion": true,
        "crs": "LYD",
+       "delayReason": "This service has been delayed by this train being late from the depot",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Lydney",
@@ -335,10 +339,11 @@
        "st": "06:38"
       },
       {
-       "affectedByDiversion": false,
+       "affectedByDiversion": true,
        "crs": "CPW",
+       "delayReason": "This service has been delayed by this train being late from the depot",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Chepstow",
@@ -346,10 +351,11 @@
        "st": "06:47"
       },
       {
-       "affectedByDiversion": false,
+       "affectedByDiversion": true,
        "crs": "CDT",
+       "delayReason": "This service has been delayed by this train being late from the depot",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Caldicot",
@@ -357,10 +363,11 @@
        "st": "06:56"
       },
       {
-       "affectedByDiversion": false,
+       "affectedByDiversion": true,
        "crs": "STJ",
+       "delayReason": "This service has been delayed by this train being late from the depot",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Severn Tunnel Junction",
@@ -368,10 +375,11 @@
        "st": "06:58"
       },
       {
-       "affectedByDiversion": false,
+       "affectedByDiversion": true,
        "crs": "NWP",
+       "delayReason": "This service has been delayed by this train being late from the depot",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Newport (South Wales)",
@@ -379,10 +387,11 @@
        "st": "07:09"
       },
       {
-       "affectedByDiversion": false,
+       "affectedByDiversion": true,
        "crs": "CDF",
+       "delayReason": "This service has been delayed by this train being late from the depot",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Cardiff Central",
@@ -742,6 +751,124 @@
        "locationName": "Cardiff Central",
        "rerouteDelay": 0,
        "st": "07:58"
+      }
+     ],
+     "serviceChangeRequired": false,
+     "serviceType": "train"
+    }
+   ]
+  },
+  {
+   "destination": [
+    {
+     "assocIsCancelled": false,
+     "crs": "PAD",
+     "locationName": "London Paddington"
+    }
+   ],
+   "detachFront": false,
+   "etd": "On time",
+   "filterLocationCancelled": false,
+   "futureCancellation": false,
+   "futureDelay": false,
+   "isCancelled": false,
+   "isCircularRoute": false,
+   "isReverseFormation": false,
+   "length": 10,
+   "operator": "Great Western Railway",
+   "operatorCode": "GW",
+   "origin": [
+    {
+     "assocIsCancelled": false,
+     "crs": "CNM",
+     "locationName": "Cheltenham Spa"
+    }
+   ],
+   "platform": "1",
+   "rsid": "GW340400",
+   "serviceID": "11459576CHLTNHM_",
+   "serviceType": "train",
+   "std": "06:48",
+   "subsequentCallingPoints": [
+    {
+     "assocIsCancelled": false,
+     "callingPoint": [
+      {
+       "affectedByDiversion": false,
+       "crs": "GCR",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 10,
+       "locationName": "Gloucester",
+       "rerouteDelay": 0,
+       "st": "06:58"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "SHU",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 10,
+       "locationName": "Stonehouse",
+       "rerouteDelay": 0,
+       "st": "07:19"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "STD",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 10,
+       "locationName": "Stroud",
+       "rerouteDelay": 0,
+       "st": "07:23"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "KEM",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 10,
+       "locationName": "Kemble",
+       "rerouteDelay": 0,
+       "st": "07:39"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "SWI",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 10,
+       "locationName": "Swindon",
+       "rerouteDelay": 0,
+       "st": "07:54"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "RDG",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 10,
+       "locationName": "Reading",
+       "rerouteDelay": 0,
+       "st": "08:26"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "PAD",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 10,
+       "locationName": "London Paddington",
+       "rerouteDelay": 0,
+       "st": "08:55"
       }
      ],
      "serviceChangeRequired": false,
