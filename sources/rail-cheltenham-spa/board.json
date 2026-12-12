@@ -9,6 +9,7 @@
  "platformAvailable": true,
  "trainServices": [
   {
+   "delayReason": "This service has been delayed by overcrowding because of a sporting event",
    "destination": [
     {
      "assocIsCancelled": false,
@@ -17,7 +18,7 @@
     }
    ],
    "detachFront": false,
-   "eta": "On time",
+   "eta": "05:19",
    "filterLocationCancelled": false,
    "futureCancellation": false,
    "futureDelay": false,
@@ -43,6 +44,7 @@
        "affectedByDiversion": false,
        "at": "04:00",
        "crs": "CDF",
+       "delayReason": "This service has been delayed by overcrowding because of a sporting event",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -54,6 +56,7 @@
        "affectedByDiversion": false,
        "at": "04:18",
        "crs": "NWP",
+       "delayReason": "This service has been delayed by overcrowding because of a sporting event",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -65,6 +68,7 @@
        "affectedByDiversion": false,
        "at": "04:31",
        "crs": "STJ",
+       "delayReason": "This service has been delayed by overcrowding because of a sporting event",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -74,9 +78,10 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "04:34",
        "crs": "CDT",
+       "delayReason": "This service has been delayed by overcrowding because of a sporting event",
        "detachFront": false,
-       "et": "04:32",
        "isCancelled": false,
        "length": 0,
        "locationName": "Caldicot",
@@ -85,9 +90,10 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "04:43",
        "crs": "CPW",
+       "delayReason": "This service has been delayed by overcrowding because of a sporting event",
        "detachFront": false,
-       "et": "04:40",
        "isCancelled": false,
        "length": 0,
        "locationName": "Chepstow",
@@ -97,8 +103,9 @@
       {
        "affectedByDiversion": false,
        "crs": "LYD",
+       "delayReason": "This service has been delayed by overcrowding because of a sporting event",
        "detachFront": false,
-       "et": "04:48",
+       "et": "04:52",
        "isCancelled": false,
        "length": 0,
        "locationName": "Lydney",
@@ -108,8 +115,9 @@
       {
        "affectedByDiversion": false,
        "crs": "GCR",
+       "delayReason": "This service has been delayed by overcrowding because of a sporting event",
        "detachFront": false,
-       "et": "On time",
+       "et": "05:12",
        "isCancelled": false,
        "length": 0,
        "locationName": "Gloucester",
@@ -598,6 +606,157 @@
        "locationName": "Cardiff Central",
        "rerouteDelay": 0,
        "st": "07:25"
+      }
+     ],
+     "serviceChangeRequired": false,
+     "serviceType": "train"
+    }
+   ]
+  },
+  {
+   "destination": [
+    {
+     "assocIsCancelled": false,
+     "crs": "CDF",
+     "locationName": "Cardiff Central",
+     "via": "via Gloucester"
+    }
+   ],
+   "detachFront": false,
+   "eta": "On time",
+   "etd": "On time",
+   "filterLocationCancelled": false,
+   "futureCancellation": false,
+   "futureDelay": false,
+   "isCancelled": false,
+   "isCircularRoute": false,
+   "isReverseFormation": false,
+   "length": 0,
+   "operator": "CrossCountry",
+   "operatorCode": "XC",
+   "origin": [
+    {
+     "assocIsCancelled": false,
+     "crs": "BHM",
+     "locationName": "Birmingham New Street"
+    }
+   ],
+   "platform": "1",
+   "previousCallingPoints": [
+    {
+     "assocIsCancelled": false,
+     "callingPoint": [
+      {
+       "affectedByDiversion": false,
+       "crs": "BHM",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Birmingham New Street",
+       "rerouteDelay": 0,
+       "st": "05:42"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "ASC",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Ashchurch for Tewkesbury",
+       "rerouteDelay": 0,
+       "st": "06:34"
+      }
+     ],
+     "serviceChangeRequired": false,
+     "serviceType": "train"
+    }
+   ],
+   "serviceID": "11595957CHLTNHM_",
+   "serviceType": "train",
+   "sta": "06:43",
+   "std": "06:44",
+   "subsequentCallingPoints": [
+    {
+     "assocIsCancelled": false,
+     "callingPoint": [
+      {
+       "affectedByDiversion": false,
+       "crs": "GCR",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Gloucester",
+       "rerouteDelay": 0,
+       "st": "06:53"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "LYD",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Lydney",
+       "rerouteDelay": 0,
+       "st": "07:15"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "CPW",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Chepstow",
+       "rerouteDelay": 0,
+       "st": "07:24"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "CDT",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Caldicot",
+       "rerouteDelay": 0,
+       "st": "07:35"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "STJ",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Severn Tunnel Junction",
+       "rerouteDelay": 0,
+       "st": "07:37"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "NWP",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Newport (South Wales)",
+       "rerouteDelay": 0,
+       "st": "07:49"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "CDF",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Cardiff Central",
+       "rerouteDelay": 0,
+       "st": "08:05"
       }
      ],
      "serviceChangeRequired": false,
