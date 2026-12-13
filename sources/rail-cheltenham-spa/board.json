@@ -8,99 +8,6 @@
    "destination": [
     {
      "assocIsCancelled": false,
-     "crs": "BHM",
-     "locationName": "Birmingham New Street"
-    }
-   ],
-   "detachFront": false,
-   "eta": "On time",
-   "filterLocationCancelled": false,
-   "futureCancellation": false,
-   "futureDelay": false,
-   "isCancelled": false,
-   "isCircularRoute": false,
-   "isReverseFormation": false,
-   "length": 0,
-   "operator": "CrossCountry",
-   "operatorCode": "XC",
-   "origin": [
-    {
-     "assocIsCancelled": false,
-     "crs": "CDF",
-     "locationName": "Cardiff Central"
-    }
-   ],
-   "platform": "BUS",
-   "previousCallingPoints": [
-    {
-     "assocIsCancelled": false,
-     "callingPoint": [
-      {
-       "affectedByDiversion": false,
-       "crs": "CDF",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 0,
-       "locationName": "Cardiff Central",
-       "rerouteDelay": 0,
-       "st": "19:45"
-      },
-      {
-       "affectedByDiversion": false,
-       "crs": "NWP",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 0,
-       "locationName": "Newport (South Wales)",
-       "rerouteDelay": 0,
-       "st": "20:15"
-      }
-     ],
-     "serviceChangeRequired": false,
-     "serviceType": "train"
-    }
-   ],
-   "serviceID": "11674584CHLTNHM_",
-   "serviceType": "bus",
-   "sta": "21:35",
-   "subsequentCallingPoints": [
-    {
-     "assocIsCancelled": false,
-     "callingPoint": [
-      {
-       "affectedByDiversion": false,
-       "crs": "WOP",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 0,
-       "locationName": "Worcestershire Parkway",
-       "rerouteDelay": 0,
-       "st": "22:10"
-      },
-      {
-       "affectedByDiversion": false,
-       "crs": "BHM",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 0,
-       "locationName": "Birmingham New Street",
-       "rerouteDelay": 0,
-       "st": "23:10"
-      }
-     ],
-     "serviceChangeRequired": false,
-     "serviceType": "train"
-    }
-   ]
-  },
-  {
-   "destination": [
-    {
-     "assocIsCancelled": false,
      "crs": "TVP",
      "locationName": "Tiverton Parkway"
     }
@@ -827,10 +734,10 @@
      "callingPoint": [
       {
        "affectedByDiversion": false,
+       "at": "21:34",
        "crs": "SWI",
        "delayReason": "This service has been delayed by train crew being delayed by service disruption",
        "detachFront": false,
-       "et": "21:32",
        "isCancelled": false,
        "length": 5,
        "locationName": "Swindon",
@@ -839,10 +746,10 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "21:47",
        "crs": "KEM",
        "delayReason": "This service has been delayed by train crew being delayed by service disruption",
        "detachFront": false,
-       "et": "21:45",
        "isCancelled": false,
        "length": 5,
        "locationName": "Kemble",
@@ -854,7 +761,7 @@
        "crs": "STD",
        "delayReason": "This service has been delayed by train crew being delayed by service disruption",
        "detachFront": false,
-       "et": "22:00",
+       "et": "22:02",
        "isCancelled": false,
        "length": 5,
        "locationName": "Stroud",
@@ -866,7 +773,7 @@
        "crs": "SHU",
        "delayReason": "This service has been delayed by train crew being delayed by service disruption",
        "detachFront": false,
-       "et": "22:04",
+       "et": "22:06",
        "isCancelled": false,
        "length": 5,
        "locationName": "Stonehouse",
@@ -1144,10 +1051,10 @@
       },
       {
        "affectedByDiversion": true,
+       "at": "21:34",
        "crs": "DBY",
        "delayReason": "This service has been delayed by emergency services dealing with an incident near the railway",
        "detachFront": false,
-       "et": "21:32",
        "isCancelled": false,
        "length": 0,
        "locationName": "Derby",
@@ -1156,9 +1063,10 @@
       },
       {
        "affectedByDiversion": true,
+       "at": "21:44",
        "crs": "BUT",
+       "delayReason": "This service has been delayed by emergency services dealing with an incident near the railway",
        "detachFront": false,
-       "et": "On time",
        "isCancelled": false,
        "length": 0,
        "locationName": "Burton-on-Trent",
@@ -1168,8 +1076,9 @@
       {
        "affectedByDiversion": true,
        "crs": "TAM",
+       "delayReason": "This service has been delayed by emergency services dealing with an incident near the railway",
        "detachFront": false,
-       "et": "On time",
+       "et": "21:54",
        "isCancelled": false,
        "length": 0,
        "locationName": "Tamworth",
