@@ -407,7 +407,7 @@
         "comment": "carriagewayClosures"
        }
       ],
-      "idG": "7-1798295070-3c9195a3-4dbe-489f-9dcb-c051b160aeee-close",
+      "idG": "7-1798296586-c2aff38a-4a8d-487c-a1e1-e5a3deb7fda5-close",
       "locationReference": {
        "locLinearLocation": {
         "gmlLineString": {
@@ -473,7 +473,7 @@
        "value": "carriagewayClosures"
       },
       "situationRecordCreationTime": "2026-12-26T12:49:30.30Z",
-      "situationRecordVersionTime": "2026-12-26T14:29:12.12Z",
+      "situationRecordVersionTime": "2026-12-26T14:58:44.44Z",
       "source": {
        "sourceIdentification": "Signs and Signals"
       },
@@ -488,7 +488,7 @@
      }
     }
    ],
-   "situationVersionTime": "2026-12-26T14:29:12.12Z"
+   "situationVersionTime": "2026-12-26T14:58:44.44Z"
   },
   {
    "headerInformation": {
@@ -513,7 +513,7 @@
         "comment": "laneClosures"
        }
       ],
-      "idG": "7-1798295070-a350e5df-e329-4851-8880-7fadfefc42a4-close",
+      "idG": "7-1798296586-54d48319-bee2-46bb-a906-57cbacedb766-close",
       "locationReference": {
        "locLinearLocation": {
         "gmlLineString": {
@@ -532,11 +532,41 @@
            },
            "carriagewayExtensionG": {
             "impactOnCarriageway": {
-             "numberOfLanesRestricted": 0,
-             "numberOfOperationalLanes": 4
+             "numberOfLanesRestricted": 2,
+             "numberOfOperationalLanes": 2
             }
            },
            "lane": [
+            {
+             "laneExtensionG": {
+              "impactOnLanes": {
+               "impactExtensionG": {
+                "laneImpactDirection": "aligned",
+                "lanesStatus": "Closed"
+               }
+              }
+             },
+             "laneNumber": 1,
+             "laneUsage": {
+              "extendedValueG": "cl1",
+              "value": "extendedG"
+             }
+            },
+            {
+             "laneExtensionG": {
+              "impactOnLanes": {
+               "impactExtensionG": {
+                "laneImpactDirection": "aligned",
+                "lanesStatus": "Closed"
+               }
+              }
+             },
+             "laneNumber": 2,
+             "laneUsage": {
+              "extendedValueG": "cl2",
+              "value": "extendedG"
+             }
+            },
             {
              "laneExtensionG": {
               "impactOnLanes": {
@@ -549,6 +579,36 @@
              "laneNumber": 2,
              "laneUsage": {
               "extendedValueG": "cl2",
+              "value": "extendedG"
+             }
+            },
+            {
+             "laneExtensionG": {
+              "impactOnLanes": {
+               "impactExtensionG": {
+                "laneImpactDirection": "aligned",
+                "lanesStatus": "Open"
+               }
+              }
+             },
+             "laneNumber": 3,
+             "laneUsage": {
+              "extendedValueG": "cl3",
+              "value": "extendedG"
+             }
+            },
+            {
+             "laneExtensionG": {
+              "impactOnLanes": {
+               "impactExtensionG": {
+                "laneImpactDirection": "aligned",
+                "lanesStatus": "Open"
+               }
+              }
+             },
+             "laneNumber": 4,
+             "laneUsage": {
+              "extendedValueG": "cl4",
               "value": "extendedG"
              }
             }
@@ -595,23 +655,23 @@
       "roadOrCarriagewayOrLaneManagementType": {
        "value": "laneClosures"
       },
-      "situationRecordCreationTime": "2026-12-26T14:11:26.26Z",
-      "situationRecordVersionTime": "2026-12-26T14:29:12.12Z",
+      "situationRecordCreationTime": "2026-12-26T14:44:01.01Z",
+      "situationRecordVersionTime": "2026-12-26T14:58:44.44Z",
       "source": {
        "sourceIdentification": "Signs and Signals"
       },
       "validity": {
-       "validityStatus": "active",
+       "validityStatus": "suspended",
        "validityTimeSpecification": {
-        "overallEndTime": "2026-12-26T14:26:26.26Z",
-        "overallStartTime": "2026-12-26T14:11:26.26Z"
+        "overallEndTime": "2026-12-26T14:59:01.01Z",
+        "overallStartTime": "2026-12-26T14:44:01.01Z"
        }
       },
       "versionG": "1"
      }
     }
    ],
-   "situationVersionTime": "2026-12-26T14:29:12.12Z"
+   "situationVersionTime": "2026-12-26T14:58:44.44Z"
   },
   {
    "headerInformation": {
@@ -636,7 +696,7 @@
         "comment": "laneClosures"
        }
       ],
-      "idG": "7-1798295070-f24d819c-526f-4bf9-84fc-f27dd33fe3d7-close",
+      "idG": "7-1798296586-8e870edd-28fa-4d54-95ab-ef3f9bfc7805-close",
       "locationReference": {
        "locLinearLocation": {
         "gmlLineString": {
@@ -655,11 +715,41 @@
            },
            "carriagewayExtensionG": {
             "impactOnCarriageway": {
-             "numberOfLanesRestricted": 0,
-             "numberOfOperationalLanes": 4
+             "numberOfLanesRestricted": 2,
+             "numberOfOperationalLanes": 2
             }
            },
            "lane": [
+            {
+             "laneExtensionG": {
+              "impactOnLanes": {
+               "impactExtensionG": {
+                "laneImpactDirection": "aligned",
+                "lanesStatus": "Closed"
+               }
+              }
+             },
+             "laneNumber": 1,
+             "laneUsage": {
+              "extendedValueG": "cl1",
+              "value": "extendedG"
+             }
+            },
+            {
+             "laneExtensionG": {
+              "impactOnLanes": {
+               "impactExtensionG": {
+                "laneImpactDirection": "aligned",
+                "lanesStatus": "Closed"
+               }
+              }
+             },
+             "laneNumber": 2,
+             "laneUsage": {
+              "extendedValueG": "cl2",
+              "value": "extendedG"
+             }
+            },
             {
              "laneExtensionG": {
               "impactOnLanes": {
@@ -672,6 +762,36 @@
              "laneNumber": 2,
              "laneUsage": {
               "extendedValueG": "cl2",
+              "value": "extendedG"
+             }
+            },
+            {
+             "laneExtensionG": {
+              "impactOnLanes": {
+               "impactExtensionG": {
+                "laneImpactDirection": "aligned",
+                "lanesStatus": "Open"
+               }
+              }
+             },
+             "laneNumber": 3,
+             "laneUsage": {
+              "extendedValueG": "cl3",
+              "value": "extendedG"
+             }
+            },
+            {
+             "laneExtensionG": {
+              "impactOnLanes": {
+               "impactExtensionG": {
+                "laneImpactDirection": "aligned",
+                "lanesStatus": "Open"
+               }
+              }
+             },
+             "laneNumber": 4,
+             "laneUsage": {
+              "extendedValueG": "cl4",
               "value": "extendedG"
              }
             }
@@ -718,23 +838,23 @@
       "roadOrCarriagewayOrLaneManagementType": {
        "value": "laneClosures"
       },
-      "situationRecordCreationTime": "2026-12-26T14:11:26.26Z",
-      "situationRecordVersionTime": "2026-12-26T14:29:12.12Z",
+      "situationRecordCreationTime": "2026-12-26T14:43:59.59Z",
+      "situationRecordVersionTime": "2026-12-26T14:58:44.44Z",
       "source": {
        "sourceIdentification": "Signs and Signals"
       },
       "validity": {
-       "validityStatus": "active",
+       "validityStatus": "suspended",
        "validityTimeSpecification": {
-        "overallEndTime": "2026-12-26T14:26:26.26Z",
-        "overallStartTime": "2026-12-26T14:11:26.26Z"
+        "overallEndTime": "2026-12-26T14:58:59.59Z",
+        "overallStartTime": "2026-12-26T14:43:59.59Z"
        }
       },
       "versionG": "1"
      }
     }
    ],
-   "situationVersionTime": "2026-12-26T14:29:12.12Z"
+   "situationVersionTime": "2026-12-26T14:58:44.44Z"
   }
  ]
 }
