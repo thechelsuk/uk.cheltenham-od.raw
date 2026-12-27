@@ -35,101 +35,6 @@
    "isCancelled": false,
    "isCircularRoute": false,
    "isReverseFormation": false,
-   "length": 5,
-   "operator": "Great Western Railway",
-   "operatorCode": "GW",
-   "origin": [
-    {
-     "assocIsCancelled": false,
-     "crs": "SWI",
-     "locationName": "Swindon"
-    }
-   ],
-   "platform": "2",
-   "previousCallingPoints": [
-    {
-     "assocIsCancelled": false,
-     "callingPoint": [
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "SWI",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Swindon",
-       "rerouteDelay": 0,
-       "st": "10:17"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "KEM",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Kemble",
-       "rerouteDelay": 0,
-       "st": "10:29"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "STD",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Stroud",
-       "rerouteDelay": 0,
-       "st": "10:44"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "SHU",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Stonehouse",
-       "rerouteDelay": 0,
-       "st": "10:49"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "GCR",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Gloucester",
-       "rerouteDelay": 0,
-       "st": "11:08"
-      }
-     ],
-     "serviceChangeRequired": false,
-     "serviceType": "train"
-    }
-   ],
-   "serviceID": "12003005CHLTNHM_",
-   "serviceType": "train",
-   "sta": "11:16"
-  },
-  {
-   "destination": [
-    {
-     "assocIsCancelled": false,
-     "crs": "CNM",
-     "locationName": "Cheltenham Spa"
-    }
-   ],
-   "detachFront": false,
-   "eta": "On time",
-   "filterLocationCancelled": false,
-   "futureCancellation": false,
-   "futureDelay": false,
-   "isCancelled": false,
-   "isCircularRoute": false,
-   "isReverseFormation": false,
    "length": 2,
    "operator": "Transport for Wales",
    "operatorCode": "AW",
@@ -824,9 +729,9 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "On time",
        "crs": "BRI",
        "detachFront": false,
-       "et": "On time",
        "isCancelled": false,
        "length": 0,
        "locationName": "Bristol Temple Meads",
@@ -1213,9 +1118,9 @@
      "callingPoint": [
       {
        "affectedByDiversion": false,
+       "at": "On time",
        "crs": "SWI",
        "detachFront": false,
-       "et": "On time",
        "isCancelled": false,
        "length": 3,
        "locationName": "Swindon",
@@ -1536,6 +1441,303 @@
        "locationName": "Worcester Foregate Street",
        "rerouteDelay": 0,
        "st": "13:20"
+      }
+     ],
+     "serviceChangeRequired": false,
+     "serviceType": "train"
+    }
+   ]
+  },
+  {
+   "delayReason": "This service has been delayed by a shortage of train managers",
+   "destination": [
+    {
+     "assocIsCancelled": false,
+     "crs": "PLY",
+     "locationName": "Plymouth"
+    }
+   ],
+   "detachFront": false,
+   "eta": "12:53",
+   "etd": "12:54",
+   "filterLocationCancelled": false,
+   "futureCancellation": false,
+   "futureDelay": false,
+   "isCancelled": false,
+   "isCircularRoute": false,
+   "isReverseFormation": false,
+   "length": 4,
+   "operator": "CrossCountry",
+   "operatorCode": "XC",
+   "origin": [
+    {
+     "assocIsCancelled": false,
+     "crs": "NCL",
+     "locationName": "Newcastle"
+    }
+   ],
+   "platform": "1",
+   "previousCallingPoints": [
+    {
+     "assocIsCancelled": false,
+     "callingPoint": [
+      {
+       "affectedByDiversion": false,
+       "at": "On time",
+       "crs": "NCL",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Newcastle",
+       "rerouteDelay": 0,
+       "st": "08:30"
+      },
+      {
+       "affectedByDiversion": false,
+       "at": "08:52",
+       "crs": "DHM",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Durham",
+       "rerouteDelay": 0,
+       "st": "08:43"
+      },
+      {
+       "affectedByDiversion": false,
+       "at": "09:12",
+       "crs": "DAR",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Darlington",
+       "rerouteDelay": 0,
+       "st": "09:04"
+      },
+      {
+       "affectedByDiversion": false,
+       "at": "09:46",
+       "crs": "YRK",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "York",
+       "rerouteDelay": 0,
+       "st": "09:35"
+      },
+      {
+       "affectedByDiversion": false,
+       "at": "10:12",
+       "crs": "LDS",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Leeds",
+       "rerouteDelay": 0,
+       "st": "10:01"
+      },
+      {
+       "affectedByDiversion": false,
+       "at": "10:28",
+       "crs": "WKF",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Wakefield Westgate",
+       "rerouteDelay": 0,
+       "st": "10:14"
+      },
+      {
+       "affectedByDiversion": false,
+       "at": "10:49",
+       "crs": "DON",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Doncaster",
+       "rerouteDelay": 0,
+       "st": "10:32"
+      },
+      {
+       "affectedByDiversion": false,
+       "at": "11:15",
+       "crs": "SHF",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Sheffield",
+       "rerouteDelay": 0,
+       "st": "10:56"
+      },
+      {
+       "affectedByDiversion": false,
+       "at": "Cancelled",
+       "cancelReason": "This service has been cancelled because of a shortage of train managers",
+       "crs": "CHD",
+       "detachFront": false,
+       "isCancelled": true,
+       "length": 4,
+       "locationName": "Chesterfield",
+       "rerouteDelay": 0,
+       "st": "11:09"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "DBY",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "et": "11:43",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Derby",
+       "rerouteDelay": 0,
+       "st": "11:31"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "BUT",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "et": "11:53",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Burton-on-Trent",
+       "rerouteDelay": 0,
+       "st": "11:41"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "TAM",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "et": "12:03",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Tamworth",
+       "rerouteDelay": 0,
+       "st": "11:52"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "WOP",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "et": "12:40",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Worcestershire Parkway",
+       "rerouteDelay": 0,
+       "st": "12:35"
+      }
+     ],
+     "serviceChangeRequired": false,
+     "serviceType": "train"
+    }
+   ],
+   "rsid": "XC161100",
+   "serviceID": "12015901CHLTNHM_",
+   "serviceType": "train",
+   "sta": "12:50",
+   "std": "12:52",
+   "subsequentCallingPoints": [
+    {
+     "assocIsCancelled": false,
+     "callingPoint": [
+      {
+       "affectedByDiversion": false,
+       "crs": "BPW",
+       "delayReason": "This service has been delayed by a shortage of train managers",
+       "detachFront": false,
+       "et": "13:22",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Bristol Parkway",
+       "rerouteDelay": 0,
+       "st": "13:20"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "BRI",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Bristol Temple Meads",
+       "rerouteDelay": 0,
+       "st": "13:35"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "TAU",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Taunton",
+       "rerouteDelay": 0,
+       "st": "14:15"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "TVP",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Tiverton Parkway",
+       "rerouteDelay": 0,
+       "st": "14:28"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "EXD",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Exeter St Davids",
+       "rerouteDelay": 0,
+       "st": "14:45"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "NTA",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Newton Abbot",
+       "rerouteDelay": 0,
+       "st": "15:08"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "TOT",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Totnes",
+       "rerouteDelay": 0,
+       "st": "15:20"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "PLY",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 4,
+       "locationName": "Plymouth",
+       "rerouteDelay": 0,
+       "st": "15:47"
       }
      ],
      "serviceChangeRequired": false,
