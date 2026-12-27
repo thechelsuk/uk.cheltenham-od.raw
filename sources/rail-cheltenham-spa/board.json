@@ -128,241 +128,6 @@
  "platformAvailable": true,
  "trainServices": [
   {
-   "destination": [
-    {
-     "assocIsCancelled": false,
-     "crs": "LDS",
-     "locationName": "Leeds"
-    }
-   ],
-   "detachFront": false,
-   "eta": "On time",
-   "etd": "On time",
-   "filterLocationCancelled": false,
-   "futureCancellation": false,
-   "futureDelay": false,
-   "isCancelled": false,
-   "isCircularRoute": false,
-   "isReverseFormation": false,
-   "length": 5,
-   "operator": "CrossCountry",
-   "operatorCode": "XC",
-   "origin": [
-    {
-     "assocIsCancelled": false,
-     "crs": "BRI",
-     "locationName": "Bristol Temple Meads"
-    }
-   ],
-   "platform": "2",
-   "previousCallingPoints": [
-    {
-     "assocIsCancelled": false,
-     "callingPoint": [
-      {
-       "affectedByDiversion": false,
-       "at": "Cancelled",
-       "cancelReason": "This service has been cancelled because of the train making extra stops because a train was cancelled",
-       "crs": "PLY",
-       "detachFront": false,
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Plymouth",
-       "rerouteDelay": 0,
-       "st": "18:27"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "Cancelled",
-       "cancelReason": "This service has been cancelled because of the train making extra stops because a train was cancelled",
-       "crs": "TOT",
-       "detachFront": false,
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Totnes",
-       "rerouteDelay": 0,
-       "st": "18:53"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "Cancelled",
-       "cancelReason": "This service has been cancelled because of the train making extra stops because a train was cancelled",
-       "crs": "NTA",
-       "detachFront": false,
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Newton Abbot",
-       "rerouteDelay": 0,
-       "st": "19:06"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "Cancelled",
-       "cancelReason": "This service has been cancelled because of the train making extra stops because a train was cancelled",
-       "crs": "EXD",
-       "detachFront": false,
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Exeter St Davids",
-       "rerouteDelay": 0,
-       "st": "19:27"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "Cancelled",
-       "cancelReason": "This service has been cancelled because of the train making extra stops because a train was cancelled",
-       "crs": "TVP",
-       "detachFront": false,
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Tiverton Parkway",
-       "rerouteDelay": 0,
-       "st": "19:40"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "Cancelled",
-       "cancelReason": "This service has been cancelled because of the train making extra stops because a train was cancelled",
-       "crs": "TAU",
-       "detachFront": false,
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Taunton",
-       "rerouteDelay": 0,
-       "st": "19:53"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "BRI",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Bristol Temple Meads",
-       "rerouteDelay": 0,
-       "st": "20:31"
-      },
-      {
-       "affectedByDiversion": false,
-       "at": "On time",
-       "crs": "BPW",
-       "detachFront": false,
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Bristol Parkway",
-       "rerouteDelay": 0,
-       "st": "20:41"
-      }
-     ],
-     "serviceChangeRequired": false,
-     "serviceType": "train"
-    }
-   ],
-   "rsid": "XC132100",
-   "serviceID": "12015861CHLTNHM_",
-   "serviceType": "train",
-   "sta": "21:10",
-   "std": "21:11",
-   "subsequentCallingPoints": [
-    {
-     "assocIsCancelled": false,
-     "callingPoint": [
-      {
-       "affectedByDiversion": false,
-       "crs": "WOP",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Worcestershire Parkway",
-       "rerouteDelay": 0,
-       "st": "21:25"
-      },
-      {
-       "affectedByDiversion": true,
-       "crs": "CEH",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Coleshill Parkway",
-       "rerouteDelay": 0,
-       "st": "22:07"
-      },
-      {
-       "affectedByDiversion": true,
-       "crs": "TAM",
-       "delayReason": "This service has been delayed by the train making extra stops because a train was cancelled",
-       "detachFront": false,
-       "et": "22:15",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Tamworth",
-       "rerouteDelay": 4,
-       "st": "22:12"
-      },
-      {
-       "affectedByDiversion": true,
-       "crs": "BUT",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Burton-on-Trent",
-       "rerouteDelay": 4,
-       "st": "22:26"
-      },
-      {
-       "affectedByDiversion": true,
-       "crs": "DBY",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Derby",
-       "rerouteDelay": 4,
-       "st": "22:37"
-      },
-      {
-       "affectedByDiversion": true,
-       "crs": "CHD",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Chesterfield",
-       "rerouteDelay": 4,
-       "st": "23:02"
-      },
-      {
-       "affectedByDiversion": true,
-       "crs": "SHF",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Sheffield",
-       "rerouteDelay": 4,
-       "st": "23:18"
-      },
-      {
-       "affectedByDiversion": true,
-       "crs": "LDS",
-       "detachFront": false,
-       "et": "On time",
-       "isCancelled": false,
-       "length": 5,
-       "locationName": "Leeds",
-       "rerouteDelay": 4,
-       "st": "00:08"
-      }
-     ],
-     "serviceChangeRequired": false,
-     "serviceType": "train"
-    }
-   ]
-  },
-  {
    "cancelReason": "This service has been cancelled because of a fault on this train",
    "destination": [
     {
@@ -464,6 +229,7 @@
    "sta": "21:27"
   },
   {
+   "delayReason": "This service has been delayed by train crew being delayed",
    "destination": [
     {
      "assocIsCancelled": false,
@@ -544,6 +310,7 @@
        "affectedByDiversion": false,
        "at": "17:54",
        "crs": "DHM",
+       "delayReason": "This service has been delayed by train crew being delayed",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -577,6 +344,7 @@
        "affectedByDiversion": false,
        "at": "19:24",
        "crs": "LDS",
+       "delayReason": "This service has been delayed by train crew being delayed",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -587,7 +355,7 @@
       {
        "affectedByDiversion": false,
        "at": "Cancelled",
-       "cancelReason": "This service has been cancelled because of a shortage of train managers",
+       "cancelReason": "This service has been cancelled because of train crew being delayed",
        "crs": "WKF",
        "detachFront": false,
        "isCancelled": true,
@@ -600,6 +368,7 @@
        "affectedByDiversion": false,
        "at": "20:10",
        "crs": "SHF",
+       "delayReason": "This service has been delayed by train crew being delayed",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -611,6 +380,7 @@
        "affectedByDiversion": false,
        "at": "20:23",
        "crs": "CHD",
+       "delayReason": "This service has been delayed by train crew being delayed",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -622,6 +392,7 @@
        "affectedByDiversion": false,
        "at": "20:43",
        "crs": "DBY",
+       "delayReason": "This service has been delayed by train crew being delayed",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -633,6 +404,7 @@
        "affectedByDiversion": false,
        "at": "20:52",
        "crs": "BUT",
+       "delayReason": "This service has been delayed by train crew being delayed",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -644,6 +416,7 @@
        "affectedByDiversion": false,
        "at": "21:04",
        "crs": "TAM",
+       "delayReason": "This service has been delayed by train crew being delayed",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -654,6 +427,7 @@
       {
        "affectedByDiversion": false,
        "crs": "WOP",
+       "delayReason": "This service has been delayed by train crew being delayed",
        "detachFront": false,
        "et": "21:41",
        "isCancelled": false,
@@ -679,6 +453,7 @@
       {
        "affectedByDiversion": false,
        "crs": "GCR",
+       "delayReason": "This service has been delayed by train crew being delayed",
        "detachFront": false,
        "et": "22:03",
        "isCancelled": false,
