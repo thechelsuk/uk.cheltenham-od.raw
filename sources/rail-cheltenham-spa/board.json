@@ -18,15 +18,14 @@
    "destination": [
     {
      "assocIsCancelled": false,
-     "crs": "WOF",
-     "locationName": "Worcester Foregate Street"
+     "crs": "CNM",
+     "locationName": "Cheltenham Spa"
     }
    ],
    "detachFront": false,
    "eta": "Delayed",
-   "etd": "Delayed",
    "filterLocationCancelled": false,
-   "futureCancellation": false,
+   "futureCancellation": true,
    "futureDelay": false,
    "isCancelled": false,
    "isCircularRoute": false,
@@ -121,18 +120,17 @@
    "serviceID": "12174989CHLTNHM_",
    "serviceType": "train",
    "sta": "10:44",
-   "std": "10:45",
    "subsequentCallingPoints": [
     {
      "assocIsCancelled": false,
      "callingPoint": [
       {
        "affectedByDiversion": false,
+       "cancelReason": "This service has been cancelled because of a fault on this train",
        "crs": "ASC",
-       "delayReason": "This service has been delayed by a fault on this train",
        "detachFront": false,
-       "et": "Delayed",
-       "isCancelled": false,
+       "et": "Cancelled",
+       "isCancelled": true,
        "length": 3,
        "locationName": "Ashchurch for Tewkesbury",
        "rerouteDelay": 0,
@@ -140,11 +138,11 @@
       },
       {
        "affectedByDiversion": false,
+       "cancelReason": "This service has been cancelled because of a fault on this train",
        "crs": "WOS",
-       "delayReason": "This service has been delayed by a fault on this train",
        "detachFront": false,
-       "et": "Delayed",
-       "isCancelled": false,
+       "et": "Cancelled",
+       "isCancelled": true,
        "length": 3,
        "locationName": "Worcester Shrub Hill",
        "rerouteDelay": 0,
@@ -152,11 +150,11 @@
       },
       {
        "affectedByDiversion": false,
+       "cancelReason": "This service has been cancelled because of a fault on this train",
        "crs": "WOF",
-       "delayReason": "This service has been delayed by a fault on this train",
        "detachFront": false,
-       "et": "Delayed",
-       "isCancelled": false,
+       "et": "Cancelled",
+       "isCancelled": true,
        "length": 3,
        "locationName": "Worcester Foregate Street",
        "rerouteDelay": 0,
@@ -169,6 +167,7 @@
    ]
   },
   {
+   "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
    "destination": [
     {
      "assocIsCancelled": false,
@@ -238,6 +237,7 @@
        "affectedByDiversion": false,
        "at": "10:52",
        "crs": "GCR",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -262,6 +262,7 @@
       {
        "affectedByDiversion": false,
        "crs": "WOP",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -273,6 +274,7 @@
       {
        "affectedByDiversion": false,
        "crs": "UNI",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -284,6 +286,7 @@
       {
        "affectedByDiversion": false,
        "crs": "BHM",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -295,6 +298,7 @@
       {
        "affectedByDiversion": false,
        "crs": "TAM",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -306,6 +310,7 @@
       {
        "affectedByDiversion": false,
        "crs": "BUT",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -317,6 +322,7 @@
       {
        "affectedByDiversion": false,
        "crs": "DBY",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -328,6 +334,7 @@
       {
        "affectedByDiversion": false,
        "crs": "CHD",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -453,6 +460,7 @@
    ]
   },
   {
+   "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
    "destination": [
     {
      "assocIsCancelled": false,
@@ -590,6 +598,7 @@
       {
        "affectedByDiversion": false,
        "crs": "WOP",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -601,6 +610,7 @@
       {
        "affectedByDiversion": false,
        "crs": "BHM",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -612,6 +622,7 @@
       {
        "affectedByDiversion": false,
        "crs": "TAM",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -623,6 +634,7 @@
       {
        "affectedByDiversion": false,
        "crs": "BUT",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -634,6 +646,7 @@
       {
        "affectedByDiversion": false,
        "crs": "DBY",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -645,6 +658,7 @@
       {
        "affectedByDiversion": false,
        "crs": "CHD",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "et": "Delayed",
        "isCancelled": false,
@@ -770,6 +784,7 @@
    ]
   },
   {
+   "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
    "destination": [
     {
      "assocIsCancelled": false,
@@ -779,8 +794,8 @@
     }
    ],
    "detachFront": false,
-   "eta": "11:17",
-   "etd": "11:18",
+   "eta": "Delayed",
+   "etd": "Delayed",
    "filterLocationCancelled": false,
    "futureCancellation": false,
    "futureDelay": false,
@@ -817,6 +832,7 @@
        "affectedByDiversion": false,
        "at": "09:15",
        "crs": "BEE",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
        "isCancelled": false,
        "length": 0,
@@ -917,8 +933,9 @@
       {
        "affectedByDiversion": false,
        "crs": "GCR",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Gloucester",
@@ -928,8 +945,9 @@
       {
        "affectedByDiversion": false,
        "crs": "CPW",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Chepstow",
@@ -939,8 +957,9 @@
       {
        "affectedByDiversion": false,
        "crs": "NWP",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Newport (South Wales)",
@@ -950,8 +969,9 @@
       {
        "affectedByDiversion": false,
        "crs": "CDF",
+       "delayReason": "This service has been delayed by a fault with barriers at a level crossing",
        "detachFront": false,
-       "et": "On time",
+       "et": "Delayed",
        "isCancelled": false,
        "length": 0,
        "locationName": "Cardiff Central",
@@ -1116,7 +1136,14 @@
    ]
   },
   {
-   "cancelReason": "This service has been cancelled because of a shortage of train crew",
+   "cancelReason": "This service has been cancelled because of a fault with barriers at a level crossing",
+   "currentDestinations": [
+    {
+     "assocIsCancelled": false,
+     "crs": "GCR",
+     "locationName": "Gloucester"
+    }
+   ],
    "destination": [
     {
      "assocIsCancelled": false,
@@ -1130,130 +1157,6 @@
    "futureCancellation": false,
    "futureDelay": false,
    "isCancelled": true,
-   "isCircularRoute": false,
-   "isReverseFormation": false,
-   "length": 0,
-   "operator": "Transport for Wales",
-   "operatorCode": "AW",
-   "origin": [
-    {
-     "assocIsCancelled": false,
-     "crs": "CDF",
-     "locationName": "Cardiff Central"
-    }
-   ],
-   "platform": "2",
-   "previousCallingPoints": [
-    {
-     "assocIsCancelled": false,
-     "callingPoint": [
-      {
-       "affectedByDiversion": false,
-       "cancelReason": "This service has been cancelled because of a shortage of train crew",
-       "crs": "CDF",
-       "detachFront": false,
-       "et": "Cancelled",
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Cardiff Central",
-       "rerouteDelay": 0,
-       "st": "10:10"
-      },
-      {
-       "affectedByDiversion": false,
-       "cancelReason": "This service has been cancelled because of a shortage of train crew",
-       "crs": "NWP",
-       "detachFront": false,
-       "et": "Cancelled",
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Newport (South Wales)",
-       "rerouteDelay": 0,
-       "st": "10:24"
-      },
-      {
-       "affectedByDiversion": false,
-       "cancelReason": "This service has been cancelled because of a shortage of train crew",
-       "crs": "STJ",
-       "detachFront": false,
-       "et": "Cancelled",
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Severn Tunnel Junction",
-       "rerouteDelay": 0,
-       "st": "10:34"
-      },
-      {
-       "affectedByDiversion": false,
-       "cancelReason": "This service has been cancelled because of a shortage of train crew",
-       "crs": "CDT",
-       "detachFront": false,
-       "et": "Cancelled",
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Caldicot",
-       "rerouteDelay": 0,
-       "st": "10:37"
-      },
-      {
-       "affectedByDiversion": false,
-       "cancelReason": "This service has been cancelled because of a shortage of train crew",
-       "crs": "CPW",
-       "detachFront": false,
-       "et": "Cancelled",
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Chepstow",
-       "rerouteDelay": 0,
-       "st": "10:45"
-      },
-      {
-       "affectedByDiversion": false,
-       "cancelReason": "This service has been cancelled because of a shortage of train crew",
-       "crs": "LYD",
-       "detachFront": false,
-       "et": "Cancelled",
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Lydney",
-       "rerouteDelay": 0,
-       "st": "10:54"
-      },
-      {
-       "affectedByDiversion": false,
-       "cancelReason": "This service has been cancelled because of a shortage of train crew",
-       "crs": "GCR",
-       "detachFront": false,
-       "et": "Cancelled",
-       "isCancelled": true,
-       "length": 0,
-       "locationName": "Gloucester",
-       "rerouteDelay": 0,
-       "st": "11:16"
-      }
-     ],
-     "serviceChangeRequired": false,
-     "serviceType": "train"
-    }
-   ],
-   "serviceID": "12162710CHLTNHM_",
-   "serviceType": "train",
-   "sta": "11:26"
-  },
-  {
-   "destination": [
-    {
-     "assocIsCancelled": false,
-     "crs": "CNM",
-     "locationName": "Cheltenham Spa"
-    }
-   ],
-   "detachFront": false,
-   "eta": "On time",
-   "filterLocationCancelled": false,
-   "futureCancellation": false,
-   "futureDelay": false,
-   "isCancelled": false,
    "isCircularRoute": false,
    "isReverseFormation": false,
    "length": 5,
@@ -1317,14 +1220,14 @@
       },
       {
        "affectedByDiversion": false,
+       "at": "11:20",
        "crs": "GCR",
        "detachFront": false,
-       "et": "On time",
        "isCancelled": false,
        "length": 5,
        "locationName": "Gloucester",
        "rerouteDelay": 0,
-       "st": "11:22"
+       "st": "11:15"
       }
      ],
      "serviceChangeRequired": false,
@@ -1864,6 +1767,200 @@
        "locationName": "Plymouth",
        "rerouteDelay": 0,
        "st": "14:47"
+      }
+     ],
+     "serviceChangeRequired": false,
+     "serviceType": "train"
+    }
+   ]
+  },
+  {
+   "destination": [
+    {
+     "assocIsCancelled": false,
+     "crs": "NOT",
+     "locationName": "Nottingham"
+    }
+   ],
+   "detachFront": false,
+   "eta": "On time",
+   "etd": "On time",
+   "filterLocationCancelled": false,
+   "futureCancellation": false,
+   "futureDelay": false,
+   "isCancelled": false,
+   "isCircularRoute": false,
+   "isReverseFormation": false,
+   "length": 0,
+   "operator": "CrossCountry",
+   "operatorCode": "XC",
+   "origin": [
+    {
+     "assocIsCancelled": false,
+     "crs": "CDF",
+     "locationName": "Cardiff Central"
+    }
+   ],
+   "platform": "2",
+   "previousCallingPoints": [
+    {
+     "assocIsCancelled": false,
+     "callingPoint": [
+      {
+       "affectedByDiversion": false,
+       "at": "On time",
+       "crs": "CDF",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Cardiff Central",
+       "rerouteDelay": 0,
+       "st": "10:45"
+      },
+      {
+       "affectedByDiversion": false,
+       "at": "On time",
+       "crs": "NWP",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Newport (South Wales)",
+       "rerouteDelay": 0,
+       "st": "10:59"
+      },
+      {
+       "affectedByDiversion": false,
+       "at": "On time",
+       "crs": "LYD",
+       "detachFront": false,
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Lydney",
+       "rerouteDelay": 0,
+       "st": "11:23"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "GCR",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Gloucester",
+       "rerouteDelay": 0,
+       "st": "11:49"
+      }
+     ],
+     "serviceChangeRequired": false,
+     "serviceType": "train"
+    }
+   ],
+   "serviceID": "12170290CHLTNHM_",
+   "serviceType": "train",
+   "sta": "11:58",
+   "std": "11:59",
+   "subsequentCallingPoints": [
+    {
+     "assocIsCancelled": false,
+     "callingPoint": [
+      {
+       "affectedByDiversion": false,
+       "crs": "WOP",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Worcestershire Parkway",
+       "rerouteDelay": 0,
+       "st": "12:14"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "UNI",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "University",
+       "rerouteDelay": 0,
+       "st": "12:38"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "BHM",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Birmingham New Street",
+       "rerouteDelay": 0,
+       "st": "12:45"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "TAM",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Tamworth",
+       "rerouteDelay": 0,
+       "st": "13:05"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "BUT",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Burton-on-Trent",
+       "rerouteDelay": 0,
+       "st": "13:17"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "DBY",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Derby",
+       "rerouteDelay": 0,
+       "st": "13:30"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "LGE",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Long Eaton",
+       "rerouteDelay": 0,
+       "st": "13:44"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "BEE",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Beeston",
+       "rerouteDelay": 0,
+       "st": "13:52"
+      },
+      {
+       "affectedByDiversion": false,
+       "crs": "NOT",
+       "detachFront": false,
+       "et": "On time",
+       "isCancelled": false,
+       "length": 0,
+       "locationName": "Nottingham",
+       "rerouteDelay": 0,
+       "st": "13:59"
       }
      ],
      "serviceChangeRequired": false,
